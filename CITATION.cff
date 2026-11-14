@@ -1,0 +1,48 @@
+cff-version: 1.2.0
+message: >-
+  If you use the LeaderSpeech speech data, please cite the dataset below and the article that
+  introduced it.
+type: dataset
+title: "LeaderSpeech: A Corpus of Speeches by National Political Leaders"
+version: "1.0"
+doi: 10.7910/DVN/OHGRC3
+url: "https://d-schafer.github.io/LeaderSpeech/"
+repository: "https://doi.org/10.7910/DVN/OHGRC3"
+license: CC-BY-4.0
+authors:
+  - family-names: Schafer
+    given-names: Dean
+    orcid: "https://orcid.org/0000-0001-6774-3755"
+  - family-names: Maerz
+    given-names: Seraphine F.
+  - family-names: Schneider
+    given-names: Carsten Q.
+  - family-names: Wagner
+    given-names: Franziska
+  - family-names: Yavuz
+    given-names: Mehmet
+keywords:
+  - political-speech
+  - political-leaders
+  - text-as-data
+  - comparative-politics
+references:
+  - type: article
+    title: "Listening to Leaders: Illiberal Speech as a Symptom of Democratic Decline"
+    authors:
+      - family-names: Maerz
+        given-names: Seraphine F.
+      - family-names: Schafer
+        given-names: Dean
+      - family-names: Schneider
+        given-names: Carsten Q.
+    journal: "Comparative Political Studies"
+    year: 2026
+    doi: 10.1177/00104140261487983
+  - type: software
+    title: "LeaderSpeech: Tools for scraping, transcribing, cleaning, and structuring speeches by national leaders"
+    authors:
+      - family-names: Schafer
+        given-names: Dean
+    version: 0.1.0
+    doi: 10.5281/zenodo.21364293

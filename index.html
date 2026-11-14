@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeaderSpeech</title>
+<meta name="description" content="LeaderSpeech: a growing corpus of speeches by national political leaders worldwide. Explore coverage by country, year and leader.">
+<meta property="og:title" content="LeaderSpeech: speeches by national political leaders">
+<meta property="og:description" content="Explore which countries, years and leaders the LeaderSpeech corpus covers.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23256abf'/%3E%3Cpath d='M9 8h4v13h9v3H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap row">
+    <p class="brand">LeaderSpeech</p>
+    <nav aria-label="Sections">
+      <a href="#explore">Coverage</a>
+      <a href="#study">What you can study</a>
+      <a href="#records">Dataset variables</a>
+      <a href="#access">Access &amp; citation</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <h1>LeaderSpeech: A Corpus of Speeches by National Political Leaders</h1>
+      <p>Speeches are representative of country leaders' (e.g. presidents, prime ministers, and monarchs) values, attitudes, policies, and positions. Metadata provides information about when, where, and to who the speech was given.</p>
+    </div>
+
+    <div class="stats" id="stats" aria-live="polite">
+      <div class="stat"><div class="label">Speeches available now</div><div class="value" id="s-avail">&nbsp;</div><div class="sub" id="s-avail-sub">&nbsp;</div></div>
+      <div class="stat"><div class="label">In preparation</div><div class="value" id="s-prep">&nbsp;</div><div class="sub">for the next release, estimated</div></div>
+      <div class="stat"><div class="label">Countries</div><div class="value" id="s-countries">&nbsp;</div><div class="sub" id="s-countries-sub">&nbsp;</div></div>
+      <div class="stat"><div class="label">Leaders</div><div class="value" id="s-leaders">&nbsp;</div><div class="sub" id="s-leaders-sub">&nbsp;</div></div>
+      <div class="stat"><div class="label">Years</div><div class="value" id="s-years">&nbsp;</div><div class="sub" id="s-langs">&nbsp;</div></div>
+    </div>
+  </div>
+
+  <section id="explore">
+    <div class="wrap">
+      <h2>Coverage by country</h2>
+      <p class="lede">Hover over a country to preview the corpus. Click to see speeches by year and by leader.
+        Country shading counts speeches available now plus those in preparation for the full release.</p>
+      <div class="toolbar">
+        <div class="search">
+          <label class="sr" for="q">Find a country or leader</label>
+          <input id="q" type="search" list="q-list" placeholder="Find a country or leader" autocomplete="off">
+          <datalist id="q-list"></datalist>
+        </div>
+        <div class="legend" id="legend" aria-label="Map legend"></div>
+      </div>
+      <div class="explorer">
+        <div class="card map-card">
+          <svg id="map" viewBox="0 0 960 470" role="img" aria-label="World map of speeches per country"></svg>
+        </div>
+        <aside class="card panel" id="panel" aria-live="polite">
+          <div class="empty" id="panel-empty">
+            <h3>Pick a country</h3>
+            <p class="region">The panel shows:</p>
+            <ol>
+              <li>speeches per year, available now and in preparation;</li>
+              <li>one row per leader in office, on the same time axis, so the years and leaders
+                we hold, and those still missing, are easy to see.</li>
+            </ol>
+            <p>Try <a href="#COL" data-iso="COL">Colombia</a>, <a href="#KOR" data-iso="KOR">South Korea</a>
+              or <a href="#FRA" data-iso="FRA">France</a>.</p>
+          </div>
+          <div id="panel-body" hidden></div>
+        </aside>
+      </div>
+      <details class="table-view">
+        <summary>All countries as a table</summary>
+        <div class="table-scroll"><table class="data" id="country-table"></table></div>
+      </details>
+    </div>
+  </section>
+
+  <section id="over-time">
+    <div class="wrap">
+      <h2>Coverage over time</h2>
+      <p class="lede">Speeches per year across all countries.</p>
+      <div class="card timeline-card">
+        <div class="timeline-legend">
+          <span><i class="sw" style="background:var(--avail)"></i>Available now</span>
+          <span><i class="sw" style="background:var(--prep)"></i>In preparation</span>
+        </div>
+        <svg id="timeline" role="img" aria-label="Speeches per year, available now and in preparation"></svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="study">
+    <div class="wrap">
+      <h2>What you can study</h2>
+      <p class="lede">Speeches are representative of country leaders' values, attitudes, policies, and positions. They can therefore be used to compare leaders across time and regime type.</p>
+      <div class="grid-3">
+        <div class="card use"><h3>Illiberal and democratic rhetoric</h3>
+          <p>The corpus is used by <a href="https://doi.org/10.1177/00104140261487983">Maerz, Schafer &amp; Schneider (2026)</a>,
+            to study leaders' illiberal attitudes (exclusive-inclusive and power concentration-dispersion), and finds that these attitudes are a symptom of democratic decline.
+            <a href="https://validation.shinyapps.io/speeches/">Explore the illiberal speech indicators.</a></p></div>
+        <div class="card use"><h3>Populism and nationalism</h3>
+          <p>How often and how intensely do leaders make thin-centered appeals to "the people", or discuss national identity? Do patterns change around
+            elections, crises and transfers of power?</p></div>
+        <div class="card use"><h3>Communication style</h3>
+          <p>Compare what leaders talk about and how: by audience, by type of event, in office and after
+            re-election, and across presidential and parliamentary systems.</p></div>
+        <div class="card use"><h3>Foreign policy and diplomacy</h3>
+          <p>Follow how leaders address other countries (Russia, China, the United States), international organizations (the EU, UN, Global Finance) and conflicts. These can be studied as the target of the speech, or as the audience using
+            the audience and speech-type labels.</p></div>
+        <div class="card use"><h3>Text-as-data methods</h3>
+          <p>A rich, multilingual corpus that can be used to build new text-scaling methods and classifiers.</p></div>
+        <div class="card use"><h3>Teaching</h3>
+          <p>A ready-to-use primary source for courses on comparative politics, political communication, and
+            computational social science.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="records">
+    <div class="wrap">
+      <h2>Dataset variables</h2>
+      <p class="lede">One row per speech, with these variables:</p>
+      <div class="card vars">
+        <div class="table-scroll">
+          <table class="data">
+            <thead><tr><th>Variable</th><th>Description</th></tr></thead>
+            <tbody>
+              <tr><td><code>doc_id</code></td><td>Unique document identifier</td></tr>
+              <tr><td><code>speaker</code>, <code>position</code></td><td>Who spoke, with standardised names, and their office (president, prime minister, …)</td></tr>
+              <tr><td><code>country</code>, <code>ISO3N</code></td><td>The speaker's country and its ISO 3166-1 numeric code</td></tr>
+              <tr><td><code>date</code>, <code>year</code></td><td>Date of the speech</td></tr>
+              <tr><td><code>title</code>, <code>context</code></td><td>The title and event information published with the speech</td></tr>
+              <tr><td><code>text</code></td><td>Full text in English</td></tr>
+              <tr><td><code>*_originlanguage</code>, <code>source_language</code></td><td>Title, context and text in the original language, and which language that is (next release)</td></tr>
+              <tr><td><code>type_of_speech</code>, <code>audience</code></td><td>Kind of event (e.g. ceremonial, diplomatic, campaign) and audience (e.g. general public, political elites)</td></tr>
+              <tr><td><code>is_ceremonial</code></td><td>Whether the speaker held a mainly ceremonial office, from the leader-tenure key</td></tr>
+              <tr><td><code>source</code></td><td>Link to the original publication</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <p class="lede" style="margin-top:14px">The speech corpus comes with a leader-tenure key. The key documents which leader held office in which
+        country-year.</p>
+    </div>
+  </section>
+
+  <section id="access">
+    <div class="wrap">
+      <h2>Access &amp; citation</h2>
+      <div class="grid-3">
+        <div class="card access">
+          <h3>Download version 1.0</h3>
+          <p><span id="a-avail">26,565</span> speeches, free to use, on Harvard Dataverse.</p>
+          <a class="btn" href="https://doi.org/10.7910/DVN/OHGRC3">Get it on Dataverse</a>
+        </div>
+        <div class="card access">
+          <h3>The next release</h3>
+          <p>Much wider coverage is being collected and cleaned now (see the map). For early access
+            or a particular country, write to Dean Schafer at <a href="mailto:dgs177@msstate.edu">dgs177@msstate.edu</a>.</p>
+        </div>
+        <div class="card access">
+          <h3>Current numbers</h3>
+          <p>Version 1.0 is publicly <strong>available</strong>. <strong>In preparation</strong> refers to speech counts for the corpus being prepared
+            for the next, full release: those already cleaned, plus an estimate for documents scraped but not screened.
+            Estimated figures are rounded
+            and marked with ~.</p>
+        </div>
+      </div>
+      <h3 style="margin:26px 0 4px">Please cite</h3>
+      <div class="cite"><button class="copy" data-copy="bib-data">Copy</button>
+<pre class="bib" id="bib-data">@data{LeaderSpeech_2026,
+  author    = {Schafer, Dean and Maerz, Seraphine F. and Schneider, Carsten Q. and Wagner, Franziska and Yavuz, Mehmet},
+  title     = {{LeaderSpeech: A Corpus of Speeches by National Political Leaders}},
+  publisher = {Harvard Dataverse},
+  year      = {2026},
+  version   = {V1},
+  doi       = {10.7910/DVN/OHGRC3}
+}</pre></div>
+      <div class="cite"><button class="copy" data-copy="bib-paper">Copy</button>
+<pre class="bib" id="bib-paper">@article{MaerzSchaferSchneider_2026,
+  author  = {Maerz, Seraphine F. and Schafer, Dean and Schneider, Carsten Q.},
+  title   = {Listening to Leaders: Illiberal Speech as a Symptom of Democratic Decline},
+  journal = {Comparative Political Studies},
+  year    = {2026},
+  doi     = {10.1177/00104140261487983}
+}</pre></div>
+      <p class="lede">The tools used to collect and clean the corpus are archived as the LeaderSpeech toolkit,
+        version 0.1.0: <a href="https://doi.org/10.5281/zenodo.21364293">doi:10.5281/zenodo.21364293</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>LeaderSpeech · Dean Schafer, Seraphine F. Maerz, Carsten Q. Schneider, Franziska Wagner, Mehmet Yavuz.</p>
+    <p id="built"></p>
+    <p>Page text and aggregate counts: CC BY 4.0. Map: Natural Earth, via world-atlas. Charts: D3.</p>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip"></div>
+<script src="assets/vendor/d3-7.9.0.min.js"></script>
+<script src="assets/vendor/topojson-client-3.1.0.min.js"></script>
+<script src="assets/world.js"></script>
+<script src="data/coverage.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
