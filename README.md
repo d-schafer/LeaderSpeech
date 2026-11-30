@@ -22,11 +22,11 @@ shading counts speeches available now plus those in preparation for the full rel
 | | |
 |---|---|
 | **Speeches available now** (version 1.0) | 26,565 from 108 countries and 324 leaders |
-| **In preparation** for the next release | ~579,000 (estimated) |
-| **Countries** | 126 |
-| **Leaders** | ~720 |
+| **In preparation** for the next release | ~486,200 (estimated) |
+| **Countries** | 127 |
+| **Leaders** | ~670 |
 | **Years** | 1945–2026 |
-| **Source languages** | 37 |
+| **Source languages** | 40 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/timeline_dark.png">
@@ -54,7 +54,7 @@ therefore be used to compare leaders across time and regime type.
 - **Text-as-data methods.** A rich, multilingual corpus that can be used to build new text-scaling
   methods and classifiers.
 
-## The shape of the dataset
+## Variables in the Dataset
 
 One row per speech, with these variables:
 
@@ -71,7 +71,7 @@ One row per speech, with these variables:
 | `is_ceremonial` | Whether the speaker held a mainly ceremonial office, from the leader-tenure key |
 | `source` | Link to the original publication |
 
-The speech corpus comes with a leader-tenure key. They key documents which leader held office in
+The speech corpus comes with a leader-tenure key. The key documents which leader held office in
 which country-year.
 
 ## Access
@@ -83,8 +83,11 @@ which country-year.
   [dgs177@msstate.edu](mailto:dgs177@msstate.edu).
 
 **Current numbers.** Version 1.0 is publicly *available*. *In preparation* refers to speech counts for
-the corpus being for the next, full release: those already cleaned, plus an estimate for documents
-scraped but not screened. Estimated figures are rounded and marked with ~. Counts updated 2026-11-14.
+the corpus being prepared for the next, full release: those already cleaned, plus an estimate for documents
+scraped but not screened. It counts speeches, interviews and official statements in a leader's name, and
+is kept on the conservative side: courtesy messages (greetings, congratulations, condolences) are left out,
+duplicate copies of the same document are removed, and the count is discounted by the share of documents a
+blind audit found misclassified. Estimated figures are rounded and marked with ~. Counts updated 2026-11-29.
 
 ## Citation
 
