@@ -33,7 +33,7 @@ shading counts speeches available now plus those in preparation for the full rel
   <img alt="Speeches per year, available now and in preparation" src="img/timeline.png">
 </picture>
 
-## What you can study
+## Uses
 
 Speeches are representative of country leaders' values, attitudes, policies, and positions. They can
 therefore be used to compare leaders across time and regime type.
