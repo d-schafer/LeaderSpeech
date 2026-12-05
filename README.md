@@ -22,11 +22,11 @@ shading counts speeches available now plus those in preparation for the full rel
 | | |
 |---|---|
 | **Speeches available now** (version 1.0) | 26,565 from 108 countries and 324 leaders |
-| **In preparation** for the next release | ~573,200 (estimated) |
+| **In preparation** for the next release | ~672,000 (estimated) |
 | **Countries** | 127 |
-| **Leaders** | ~690 |
+| **Leaders** | ~710 |
 | **Years** | 1945–2026 |
-| **Source languages** | 45 |
+| **Source languages** | 48 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/timeline_dark.png">
@@ -87,7 +87,7 @@ the corpus being prepared for the next, full release: those already cleaned, plu
 scraped but not screened. It counts speeches, interviews and official statements in a leader's name, and
 is kept on the conservative side: courtesy messages (greetings, congratulations, condolences) are left out,
 duplicate copies of the same document are removed, and the count is discounted by the share of documents a
-blind audit found misclassified. Estimated figures are rounded and marked with ~. Counts updated 2026-12-02.
+blind audit found misclassified. Estimated figures are rounded and marked with ~. Counts updated 2026-12-05.
 
 ## Citation
 
