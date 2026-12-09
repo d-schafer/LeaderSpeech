@@ -22,11 +22,11 @@ shading counts speeches available now plus those in preparation for the full rel
 | | |
 |---|---|
 | **Speeches available now** (version 1.0) | 26,565 from 108 countries and 324 leaders |
-| **In preparation** for the next release | ~756,000 (estimated) |
-| **Countries** | 140 |
-| **Leaders** | ~800 |
+| **In preparation** for the next release | ~816,600 (estimated) |
+| **Countries** | 158 |
+| **Leaders** | ~840 |
 | **Years** | 1945–2026 |
-| **Source languages** | 53 |
+| **Source languages** | 57 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/timeline_dark.png">
