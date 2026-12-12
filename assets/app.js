@@ -407,7 +407,8 @@
     { k: "leaders", t: "Leaders", n: true, v: nLeaders, f: (c) => String(nLeaders(c)) },
     { k: "years", t: "Years", v: (c) => c.y0 || 0, f: (c) => (c.y0 ? c.y0 + "–" + c.y1 : "") },
   ];
-  let sortK = "prep", sortDir = -1;
+  // Alphabetical by country on load (researcher, 2026-12-11); the headers still re-sort.
+  let sortK = "name", sortDir = 1;
   function renderTable() {
     const col = cols.find((c) => c.k === sortK);
     const rows = countries.slice().sort((a, b) => {
